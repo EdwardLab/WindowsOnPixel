@@ -4,7 +4,9 @@ This project documents a **working setup to run Windows (including Windows PE / 
 
 The main challenge is **Tensor’s big.LITTLE CPU topology and KVM behavior during early boot**, which causes Windows to hang at the EDK2 screen unless CPU affinity is carefully controlled.
 
-This repository provides a `run.sh` script and a prebuilt QEMU binary to solve that.
+This repository provides a `run.sh` script and a prebuilt QEMU binary to solve that.![3](imgs/3.jpg)
+
+![1](imgs/1.jpg)
 
 ------
 
@@ -208,3 +210,5 @@ You are encouraged to:
 - Tune performance for your Tensor generation
 
 This repository exists to document a **real, working solution** to running Windows on Pixel hardware using native KVM.
+
+![2](imgs/2.jpg)
